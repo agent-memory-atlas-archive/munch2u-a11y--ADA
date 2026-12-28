@@ -1,0 +1,26 @@
+# All runtime output is private by default.
+/core/runs/
+/runs/
+/Books/*
+!/Books/AnotherWayHome.txt
+!/Books/CallAndAnswer.txt
+/core/early/buttons/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.safetensors
+*.zst
+*.jsonl
+*.log
+*.wav
+*.zip
+*.tar*
+*.bundle
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/

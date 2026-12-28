@@ -1,0 +1,14 @@
+# The partner demonstrates these paths. Each caption describes the visible board.
+# First visit each feature separately. The last column joins them on a later pass.
+small circle left stop | What moved? The small circle. | Which way? left. | How did it end? It stopped. | What happened? The small circle went left and stopped.
+big star up back | What moved? The big star. | Which way? up. | How did it end? It returned. | What happened? The big star went up and returned.
+small square right back | What moved? The small square. | Which way? right. | How did it end? It returned. | What happened? The small square went right and returned.
+big circle down stop | What moved? The big circle. | Which way? down. | How did it end? It stopped. | What happened? The big circle went down and stopped.
+big square left back | What moved? The big square. | Which way? left. | How did it end? It returned. | What happened? The big square went left and returned.
+small star down back | What moved? The small star. | Which way? down. | How did it end? It returned. | What happened? The small star went down and returned.
+big circle right back | What moved? The big circle. | Which way? right. | How did it end? It returned. | What happened? The big circle went right and returned.
+small square up stop | What moved? The small square. | Which way? up. | How did it end? It stopped. | What happened? The small square went up and stopped.
+small circle up back | What moved? The small circle. | Which way? up. | How did it end? It returned. | What happened? The small circle went up and returned.
+big star right stop | What moved? The big star. | Which way? right. | How did it end? It stopped. | What happened? The big star went right and stopped.
+big square down stop | What moved? The big square. | Which way? down. | How did it end? It stopped. | What happened? The big square went down and stopped.
+small star left stop | What moved? The small star. | Which way? left. | How did it end? It stopped. | What happened? The small star went left and stopped.

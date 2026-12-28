@@ -1,0 +1,10 @@
+Python reads the instructions you put together.
+In [word for word in words], word is a name you give to one thing at a time.
+Here the things are lines. You can use a short name or a long one.
+lines goes through the page in its original order.
+dict.fromkeys(lines) visits each different line once, in order of first appearance.
+sorted(lines) visits the lines in alphabetical order. key=len compares their lengths instead.
+An if test decides whether to keep a line. Without a test all the lines come through.
+s.strip() is empty when s is only spaces. Empty text counts as false.
+s.endswith('.') tests for a final dot. You can try another mark.
+Change one part and look for its effect.

@@ -1,0 +1,85 @@
+{
+  "parameters": 34027464,
+  "by_module": {
+    "table": 131072,
+    "edges": 32768,
+    "bias": 256,
+    "sense": 16384,
+    "h": 12611584,
+    "c": 18917376,
+    "to_h": 262144,
+    "to_c": 262144,
+    "gates": 8192,
+    "Q": 262144,
+    "K": 262144,
+    "V": 262144,
+    "W": 4096,
+    "sensor": 3072,
+    "motor": 6144,
+    "aux": 4096,
+    "edit": 2048,
+    "persistent": 33024,
+    "thought": 549963,
+    "flow": 143656,
+    "attention": 249924,
+    "expression_control": 3089
+  },
+  "H": 8,
+  "C": 12,
+  "width": 512,
+  "state_shapes": [
+    [
+      20,
+      1,
+      512
+    ],
+    [
+      1,
+      512
+    ],
+    [
+      1,
+      512
+    ],
+    [
+      1,
+      8,
+      64,
+      64
+    ],
+    [
+      1,
+      8,
+      64,
+      64
+    ],
+    [
+      1,
+      512
+    ],
+    [
+      1,
+      512
+    ],
+    [
+      1,
+      512,
+      65
+    ]
+  ],
+  "regional_edges": [
+    8,
+    32,
+    2,
+    64
+  ],
+  "contrasts": 0,
+  "concepts": {
+    "experiences": 0,
+    "heard_forms": 0,
+    "grounded_forms": 0,
+    "alpha": 0.1,
+    "beta": 0.05,
+    "confirmed": 0
+  }
+}

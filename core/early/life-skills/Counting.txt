@@ -1,0 +1,7 @@
+Count the rows at the start. Include the empty ones.
+If a page has five lines and two are missing from the copy, three remain.
+5 - 2 = 3
+Put them back to check.
+3 + 2 = 5
+If only the order changes, how many are missing?
+The same count can hide a different order. Read the lines as well.

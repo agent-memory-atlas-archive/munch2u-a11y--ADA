@@ -77,3 +77,17 @@ The release check covers CPU creation and checkpoint verification. Live behavior
 Useful feedback includes the source revision, a minimal interaction, the expected mechanism, and the first event where the observed behavior diverged. Separate operator demonstrations from free actions. Please remove private input, hardware details and file contents from any examples you share.
 
 **Privacy.** Sessions write local observations, operator input, outputs, notebook pages and model state under `core/runs/`. That directory is ignored by Git. Keep it private. Only offer files you intend the learner to read. The [desk](core/desk.py) and [workbench](core/workbench.py) use constrained operations. Published text has no shell channel.
+
+## Sharing improvements
+
+We welcome pull requests that other developers can reproduce and build on. If you change how Ada learns, please describe the behavior you saw, the mechanism you changed and how you checked the result. A short before-and-after interaction with the same starting conditions is especially useful. Keep private sessions and checkpoints out of the pull request.
+
+## License
+
+Ada's source code, documentation and example materials in this repository are licensed under the [Mozilla Public License 2.0](LICENSE). Dependencies retain their own licenses.
+
+If you distribute a modified version outside your organization, make the source of the covered files, including your changes, available to recipients under MPL 2.0. See [Mozilla's FAQ](https://www.mozilla.org/en-US/MPL/2.0/FAQ/) for details. Sending changes back here is voluntary and helps us incorporate them into Ada.
+
+> This Source Code Form is subject to the terms of the Mozilla Public
+> License, v. 2.0. If a copy of the MPL was not distributed with this
+> file, You can obtain one at http://mozilla.org/MPL/2.0/.
